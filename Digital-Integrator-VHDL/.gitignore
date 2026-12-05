@@ -1,0 +1,12 @@
+# GHDL build and simulation artifacts
+work-obj*.cf
+*.o
+*.ghw
+*.vcd
+tb_digital_integrator
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
